@@ -8,8 +8,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Two a.m. again: you stare into my light like answers live here, "
-    "between three-week rice and a sauce that expired in October. Close me."
+    "2 AM, third visit: nothing new spawned, just your empty carton put back. "
+    "Grab your cheese handful; I'm not a vending machine."
 )
 
 
